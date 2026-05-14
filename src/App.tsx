@@ -106,8 +106,8 @@ export default function App() {
               <h3>{item.name}</h3>
         
               <span className="item-price">
-                {item.price} RSD
-                {item.unit && <> / {item.unit}</>}
+                <span className="item-price-main">{item.price} RSD</span>
+                {item.unit && <span className="item-unit">{item.unit}</span>}
               </span>
             </div>
         
